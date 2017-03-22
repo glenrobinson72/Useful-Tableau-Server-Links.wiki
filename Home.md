@@ -1,5 +1,5 @@
 
-Tableau Server Links
+# Tableau Server Links
 
 
 Admin Views
@@ -55,7 +55,7 @@ https://github.com/glenrobinson72
 Blog Sites
 https://www.interworks.com/blog
 https://www.interworks.co.uk/blog
-vizninja.com
+https://vizninja.com
 http://tableaulove.tumblr.com/
 http://ugamarkj.blogspot.co.uk/
 http://databoss.starschema.net/
